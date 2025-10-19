@@ -1,0 +1,20 @@
+{
+  "name": "product-feed-exporter",
+  "version": "1.0.0",
+  "description": "Download product feed JSON and export product details to Excel",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "serve": "node server.js",
+    "test": "node index.js --help"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.4.0",
+    "exceljs": "^4.3.0",
+    "yargs": "^17.7.2",
+    "fast-xml-parser": "^4.2.4",
+    "express": "^4.18.2"
+  }
+}
